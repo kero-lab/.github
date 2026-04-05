@@ -7,13 +7,14 @@ Community tools, shared libraries, and open-source projects from the RemLab ecos
 | Repo | Description | Access |
 |------|-------------|--------|
 | [kerohub](https://github.com/kero-lab/kerohub) | Friends Platform — game servers, media access, community tools | Invite only |
+| [kero-games](https://github.com/kero-lab/kero-games) | Cross-platform multiplayer game platform (Colyseus + React) | Invite only |
 | [ui](https://github.com/kero-lab/ui) | Shared React component library (Radix UI + Tailwind) | Public |
 | [game-assets](https://github.com/kero-lab/game-assets) | SteamGridDB client for game server icons | Public |
 | [game-rcon](https://github.com/kero-lab/game-rcon) | Factorio RCON client for live server stats | Public |
 
 ## Contributing
 
-Org members can find [good first issues](https://github.com/kero-lab/kerohub/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) in KeroHub to get started. See each repo's CONTRIBUTING.md for setup instructions.
+Org members can find [good first issues](https://github.com/kero-lab/kerohub/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) in KeroHub, or check [kero-games](https://github.com/kero-lab/kero-games/blob/main/CONTRIBUTING.md) for the game platform. See each repo's CONTRIBUTING.md for setup instructions.
 
 ## Links
 
