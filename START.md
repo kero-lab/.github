@@ -4,6 +4,15 @@ Work however you like. By hand, with an AI, in any editor, on any computer. Nobo
 
 New to all of this? Take the first way. Know your way around git? Skip to the second.
 
+## Am I in?
+
+You get access to each project separately; there is nothing else to join. Sign in to GitHub and open the one you want to work on:
+
+- [Kero Games](https://github.com/kero-lab/kero-games) and [KeroHub](https://github.com/kero-lab/kerohub): you see a list of files? You're in. You see a 404 page? Not yet: check that you're signed in with the right account, then [look for an open invite](https://github.com/kero-lab), or send Ara your GitHub name.
+- [Kero UI](https://github.com/kero-lab/ui): open to everybody.
+
+The Discord server is separate. It doesn't give you access to the code, and you don't need it to start.
+
 ## With an AI
 
 You need an AI app that can run things on your computer, like Claude Code, Codex, Cursor or Gemini CLI. Paste this into it:
@@ -49,7 +58,7 @@ You are helping somebody start with a Kero Lab project. They may never have used
 
 1. **Ask what they want to make** and which project it's for: `kero-games` (small browser games), `kerohub` (the community website) or `ui` (shared components, public). Not sure? Suggest `kero-games`. If they already said it, don't ask again.
 2. **Look before you install.** Check the system, then `git`, `node` (22 or newer), `bun` and `gh`. Say what is missing and what each one is for in one short sentence, and ask once before you install them. Use the system's own installer, such as winget or Homebrew, or the tool's official site. Check the version you got: some systems still install an old Node. After installing Bun, open a new terminal or use `~/.bun/bin/bun`.
-3. **Access.** `ui` is open to everybody: a GitHub account is only needed to send something in. `kero-games` and `kerohub` are private. For those they need two-factor sign-in on GitHub (https://github.com/settings/security, usually an app on their phone that shows codes; help them set it up) and an invite: they send Ara their GitHub name, then accept the invite in their mail or at https://github.com/kero-lab. No invite yet? Start with `ui`, or make the idea as a small thing of its own meanwhile.
+3. **Access.** `ui` is open to everybody: a GitHub account is only needed to send something in. `kero-games` and `kerohub` are private. For those they need two-factor sign-in on GitHub (https://github.com/settings/security, usually an app on their phone that shows codes; help them set it up) and an invite: they send Ara their GitHub name, then accept the invite in their mail or at https://github.com/kero-lab. **Check first whether they're already in,** because access is per project and they may not know: once they're signed in, `gh repo view kero-lab/<project>` works if they are, and so does opening the project's page on GitHub, which shows a 404 if they aren't. Tell them the answer in one sentence. No invite yet? Start with `ui`, or make the idea as a small thing of its own meanwhile.
 4. **Their name on the work.** If git has no name and mail address yet, ask which name they want, and use the private address GitHub gives them (https://github.com/settings/emails) instead of their own, because everyone who can see the project can read it.
 5. **Signing in is for them, not for you.** Tell them how to open a terminal on their system, give them this to run there, and wait: `gh auth login --web --git-protocol https --scopes read:packages`. If it asks whether to use this sign-in for Git, the answer is yes. It shows a code, and they type that on the GitHub page that opens. Never ask them to paste a password, a code or a token into the chat.
 6. **Get the project:** `gh repo fork kero-lab/<project> --clone`, go into the folder, then read its `CONTRIBUTING.md`, and its `CLAUDE.md` if it has one, completely. Only `ui`, without signing in: `git clone https://github.com/kero-lab/ui.git`, and `gh repo fork --remote` once they want to send something.
