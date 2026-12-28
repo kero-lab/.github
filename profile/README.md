@@ -14,6 +14,8 @@ Community tools, shared libraries, and open-source projects from the RemLab ecos
 
 ## Contributing
 
+New here? Read [how we work together](https://github.com/kero-lab/.github/blob/main/HOW_WE_WORK.md) first. It takes a minute.
+
 Org members can find [good first issues](https://github.com/kero-lab/kerohub/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) in KeroHub, or check [kero-games](https://github.com/kero-lab/kero-games/blob/main/CONTRIBUTING.md) for the game platform. See each repo's CONTRIBUTING.md for setup instructions.
 
 ## Links
